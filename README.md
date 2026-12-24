@@ -1,16 +1,19 @@
-## Hi there 👋
+# Shiv Patel
 
-<!--
-**Shivp190/Shivp190** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data & BI Analyst at a nonprofit free clinic in Pensacola, Florida. I'm also working on an M.S. in Data Science at the University of West Florida, expected December 2027.
 
-Here are some ideas to get you started:
+I build reporting and data pipelines, mostly with SQL Server, SSIS, Power BI and Python. That work is private, so the projects below show how I approach it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+**[Sales Analytics Platform](https://github.com/Shivp190/sales-analytics-platform)**
+A data warehouse for a simulated sales business in five currencies. Python loads the data into PostgreSQL and dbt turns it into a tested star schema. Bad records are planted on purpose, and the tests check that every one is caught.
+`Python` `PostgreSQL` `dbt` `Docker`
+
+**[Salivary pH and Life Satisfaction](https://github.com/Shivp190/SalivaStudyPublication)**
+Analysis code for a research paper under review. It asks whether the two are related once sleep and stress are taken into account. I'm a co-author and the lead data analyst.
+`Python` `SciPy` `Statistics`
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/shiv-patel-59b396298/) · [shivpatel0190@gmail.com](mailto:shivpatel0190@gmail.com)
