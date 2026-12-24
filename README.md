@@ -1,8 +1,24 @@
 # Shiv Patel
 
-Data & BI Analyst at a nonprofit free clinic in Pensacola, Florida. I'm also working on an M.S. in Data Science at the University of West Florida, expected December 2027.
+I'm a Data & BI Analyst at Health and Hope Clinic, a nonprofit free clinic in Pensacola, Florida, and a data science master's student at the University of West Florida.
 
-I build reporting and data pipelines, mostly with SQL Server, SSIS, Power BI and Python. That work is private, so the projects below show how I approach it.
+## About me
+
+When I started at the clinic, reporting was disorganized, and collecting more data wasn't fixing it. I built a SQL Server pipeline and a Power BI platform so there's one consistent way to get a report. Upper management uses three of those dashboards, and the same numbers go to the board and into our grant reporting. That work has helped secure funding and improve patient throughput.
+
+I'm also part of the team that turned a 13-form paper intake packet into an app. My part was the patient record integration, the database behind it and the finished PDFs.
+
+Outside the clinic, I'm a co-author and the lead data analyst on a research paper that's under review. It asks whether salivary pH and life satisfaction are related once you account for sleep and stress.
+
+My M.S. is in the analytics and modeling track. I have a 3.9 GPA so far and expect to finish in December 2027. My bachelor's is in Management Information Systems, also from UWF, so I came to data science from the business side.
+
+## What I use
+
+| | |
+|---|---|
+| **At work** | SQL Server, SSIS, Power BI, Python, .NET Web API, MongoDB, Excel |
+| **For statistics and research** | Python (pandas, NumPy, SciPy), R |
+| **In my own projects** | PostgreSQL, dbt, Docker, GitHub Actions |
 
 ## Projects
 
@@ -11,8 +27,10 @@ A data warehouse for a simulated sales business in five currencies. Python loads
 `Python` `PostgreSQL` `dbt` `Docker`
 
 **[Salivary pH and Life Satisfaction](https://github.com/Shivp190/SalivaStudyPublication)**<br>
-Analysis code for a research paper under review. It asks whether the two are related once sleep and stress are taken into account. I'm a co-author and the lead data analyst.<br>
+The analysis code for the paper above, with made-up sample data so anyone can run it.<br>
 `Python` `SciPy` `Statistics`
+
+Most of my clinic work is private because it involves patient data, so these are the best place to see how I work.
 
 ## Contact
 
