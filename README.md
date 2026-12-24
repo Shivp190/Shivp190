@@ -2,11 +2,13 @@
 
 I'm a Data & BI Analyst at Health and Hope Clinic, a nonprofit free clinic in Pensacola, Florida, and a data science master's student at the University of West Florida.
 
+**I'm looking for my next role** in data analysis, business intelligence or data science. The best way to reach me is [email](mailto:shivpatel0190@gmail.com) or [LinkedIn](https://www.linkedin.com/in/shiv-patel-59b396298/).
+
 ## About me
 
 When I started at the clinic, reporting was disorganized, and collecting more data wasn't fixing it. I built a SQL Server pipeline and a Power BI platform so there's one consistent way to get a report. Upper management uses three of those dashboards, and the same numbers go to the board and into our grant reporting. That work has helped secure funding and improve patient throughput.
 
-I'm also part of the team that turned a 13-form paper intake packet into an app. My part was the patient record integration, the database behind it and the finished PDFs.
+I'm also part of the team building an app to replace the clinic's 13-form paper intake packet. It's still in development. My part is the patient record integration, the database behind it and the finished PDFs.
 
 Outside the clinic, I'm a co-author and the lead data analyst on a research paper that's under review. It asks whether salivary pH and life satisfaction are related once you account for sleep and stress.
 
