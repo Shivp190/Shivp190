@@ -6,12 +6,12 @@ I build reporting and data pipelines, mostly with SQL Server, SSIS, Power BI and
 
 ## Projects
 
-**[Sales Analytics Platform](https://github.com/Shivp190/sales-analytics-platform)**
-A data warehouse for a simulated sales business in five currencies. Python loads the data into PostgreSQL and dbt turns it into a tested star schema. Bad records are planted on purpose, and the tests check that every one is caught.
+**[Sales Analytics Platform](https://github.com/Shivp190/sales-analytics-platform)**<br>
+A data warehouse for a simulated sales business in five currencies. Python loads the data into PostgreSQL and dbt turns it into a tested star schema. Bad records are planted on purpose, and the tests check that every one is caught.<br>
 `Python` `PostgreSQL` `dbt` `Docker`
 
-**[Salivary pH and Life Satisfaction](https://github.com/Shivp190/SalivaStudyPublication)**
-Analysis code for a research paper under review. It asks whether the two are related once sleep and stress are taken into account. I'm a co-author and the lead data analyst.
+**[Salivary pH and Life Satisfaction](https://github.com/Shivp190/SalivaStudyPublication)**<br>
+Analysis code for a research paper under review. It asks whether the two are related once sleep and stress are taken into account. I'm a co-author and the lead data analyst.<br>
 `Python` `SciPy` `Statistics`
 
 ## Contact
